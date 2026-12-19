@@ -64,7 +64,7 @@ ProgressTracker/
 │   │   └── App.tsx  
 │   └── package.json  
 │  
-├── progresstracker.server/  
+├── ProgressTracker.Server/  
 │   ├── Controllers/  
 │   ├── Models/  
 │   ├── Services/  
