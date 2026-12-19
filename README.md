@@ -79,10 +79,13 @@ ProgressTracker/
 ## Screenshots
 
 ### Dashboard
-![Dashboard](docs/images/reim_dashboard.png)
+![Dashboard](docs/images/pt_dashboard.png)
 
-### Account
-![Account](docs/images/reim_account.png)
+### Calendar
+![Calendar](docs/images/pt_calendar.png)
 
-### AI Autofill from Receipt
-![AIAutoFill](docs/images/reim_aiautofill.png)
+### Add Goal Item
+![Add](docs/images/pt_add.png)
+
+### Mobile Compatibility
+![Mobile](docs/images/pt_mobile.png)
