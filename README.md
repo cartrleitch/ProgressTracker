@@ -89,3 +89,9 @@ ProgressTracker/
 
 ### Mobile Compatibility
 ![Mobile](docs/images/pt_mobile.png)
+
+## Planned Features
+
+- Notification as reminders to complete goals or submit status
+- Badges and achievements for certain accomplishments
+- Better account management support
