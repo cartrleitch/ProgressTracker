@@ -1,5 +1,7 @@
-# Progress Tracker  (deployed at progress.carterleitch.dev)
+# Progress Tracker
 Progress tracker app for tracking daily, weekly, monthly, and yearly progress on goals. Intent is for the app to encourage completing goals and building good habits as much as possible.
+
+Deployed at https://progress.carterleitch.dev/
 
 ## Features
 - Multi-user authentication and authorization
